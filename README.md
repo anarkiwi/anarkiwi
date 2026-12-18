@@ -2,20 +2,17 @@
 
 Networks, radios, Tesla coils, and 8-bit sound. Wellington, NZ · [vandervecken.com](https://www.vandervecken.com)
 
-Engineer/experimenter — 14 yrs at Google (network research/SDN), independent since 2019; consultant + hardware hacker. `Python · C · C++ · Go · Rust · 6502/68HC11 asm · VHDL · LiteX/Migen`
+Engineer/experimenter — 14 yrs at Google (network research/SDN), independent since 2019; consultant + hardware hacker.
 
 | Theme | Start with |
 | --- | --- |
 | [Networking & SDN](#networking--sdn) | [FAUCET](https://github.com/faucetsdn/faucet), [dovesnap](https://github.com/anarkiwi/dovesnap), [colatrl](https://github.com/colatrl/colatrl) |
 | [RF, SDR & radar](#rf-sdr--radar) | [gamutRF](https://github.com/IQTLabs/gamutRF), [samples2djidroneid](https://github.com/anarkiwi/samples2djidroneid), [canny-valley](https://github.com/anarkiwi/canny-valley) |
-| [Tesla coils & instruments](#tesla-coils--instruments) | [chime_red2](https://github.com/anarkiwi/chime_red2), [third-light](https://github.com/anarkiwi/third-light) |
-| [Video, vector & display](#video-vector--display) | [rutt-etra-cv2](https://github.com/anarkiwi/rutt-etra-cv2), [vekterm](https://github.com/anarkiwi/vekterm) |
+| [Retrocomputing & reverse engineering](#retrocomputing--reverse-engineering) | [6502 reverse engineering](#6502-reverse-engineering) · [C64 hardware & software](#c64-hardware--software) · [SID music: formats & analysis](#sid-music-formats--analysis) · [KIM-1](#kim-1) · [Vectrex](#vectrex) · [Other machines & CPUs](#other-machines--cpus) |
+| [Tesla coils](#tesla-coils) | [chime_red2](https://github.com/anarkiwi/chime_red2), [third-light](https://github.com/anarkiwi/third-light) |
+| [Instruments](#instruments) | [lharpsensor](https://github.com/anarkiwi/lharpsensor), [Malaria](https://github.com/anarkiwi/Malaria) |
+| [Video & display](#video--display) | [rutt-etra-cv2](https://github.com/anarkiwi/rutt-etra-cv2), [nbtvencoder](https://github.com/anarkiwi/nbtvencoder) |
 | [FPGA](#fpga) | [reefervole](https://github.com/anarkiwi/reefervole) |
-| [6502 reverse engineering](#6502-reverse-engineering) | [deity-informant](https://github.com/anarkiwi/deity-informant), [jennings](https://github.com/anarkiwi/jennings), [vagrant-moses](https://github.com/anarkiwi/vagrant-moses) |
-| [Other CPUs & emulation](#other-cpus--emulation) | [m68hc11](https://github.com/anarkiwi/m68hc11), [pyvacs](https://github.com/anarkiwi/pyvacs) |
-| [KIM-1](#kim-1) | [kimdos](https://github.com/anarkiwi/kimdos), [kimformer](https://github.com/anarkiwi/kimformer) |
-| [C64 hardware & software](#c64-hardware--software) | [Vessel](https://github.com/anarkiwi/vessel), [asid-vice](https://github.com/anarkiwi/asid-vice), [ulytiterm](https://github.com/anarkiwi/ulytiterm) |
-| [SID music: formats & analysis](#sid-music-formats--analysis) | [unitracker](https://github.com/anarkiwi/unitracker), [pygoattracker](https://github.com/anarkiwi/pygoattracker), [desidulate](https://github.com/anarkiwi/desidulate) |
 | [ML & GPU builds](#ml--gpu-builds) | [sentinel-solver](https://github.com/anarkiwi/sentinel-solver), [jetson-pytorch](https://github.com/anarkiwi/jetson-pytorch) |
 | [Agentic coding & code quality](#agentic-coding--code-quality) | [pysayme](https://github.com/anarkiwi/pysayme), [pyteastrainer](https://github.com/anarkiwi/pyteastrainer) |
 | [Containers & infrastructure](#containers--infrastructure) | [docker-mos-llvm-sdk](https://github.com/anarkiwi/docker-mos-llvm-sdk), [dependabot-merger](https://github.com/anarkiwi/dependabot-merger) |
@@ -25,8 +22,6 @@ Engineer/experimenter — 14 yrs at Google (network research/SDN), independent s
 - [FAUCET](https://github.com/faucetsdn/faucet) — production OpenFlow controller; founding contributor. Deployed/cited by [NATO STO coalition tactical networks](https://www.sto.nato.int/document/a-software-defined-networking-architecture-for-coalition-tactical-military-networks/) (ICMCIS 2025), [Sandia National Laboratories](https://conference.faucet.nz/assets/files/Timothy+Toole+-+FAUCET+at+Sandia+National+Laboratories.pdf) (2019), [IQT Labs *Defensive 5G*](https://forum.defcon.org/filedata/fetch?id=243179&d=1660004109) (DEF CON 30, 2022)
 - [dovesnap](https://github.com/anarkiwi/dovesnap) — Docker OVS network plugin for FAUCET
 - [faucetconfrpc](https://github.com/anarkiwi/faucetconfrpc) — RPC for FAUCET config files
-- [pipette](https://github.com/anarkiwi/pipette) — SDN/NFV coprocessor controller (archived)
-- [notnicetcp](https://github.com/anarkiwi/notnicetcp) — eBPF coprocessor that degrades TCP (archived)
 - [colatrl](https://github.com/colatrl/colatrl) — eBPF [CLAT](https://datatracker.ietf.org/doc/html/rfc6877)/464XLAT, originally by Maciej Żenczykowski
 - [tshark2pandas](https://github.com/anarkiwi/tshark2pandas) — tshark JSON straight into pandas
 - [docker-openvpn](https://github.com/anarkiwi/docker-openvpn) — thin, config-mounted OpenVPN server image
@@ -41,37 +36,11 @@ Engineer/experimenter — 14 yrs at Google (network research/SDN), independent s
 - [pic2iq](https://github.com/anarkiwi/pic2iq) — images as I/Q samples whose spectrogram shows the image
 - [pysigsaly](https://github.com/anarkiwi/pysigsaly) — emulator of SIGSALY, Bell Labs' 1943 digital secure voice system
 - [grclyify](https://github.com/anarkiwi/grclyify) — CLI variable overrides and runtime caps for generated GNU Radio flowgraphs
-- [mt_rx_samples_to_file](https://github.com/anarkiwi/mt_rx_samples_to_file) — threaded UHD sample recorder (archived; now [uhd_sample_recorder](https://github.com/IQTLabs/uhd_sample_recorder))
-- [gamutrf-deps](https://github.com/anarkiwi/gamutrf-deps) — gamutRF dependencies (archived)
 - [pysim-docker](https://github.com/anarkiwi/pysim-docker) — pySim in Docker
 
-## Tesla coils & instruments
-- [chime_red2](https://github.com/anarkiwi/chime_red2) — CHIME RED II, a MIDI-driven musical Tesla coil controller
-- [midivoder](https://github.com/anarkiwi/midivoder) — voice to multi-channel MIDI vocoder, sings through the coil
-- [third-light](https://github.com/anarkiwi/third-light) — SSTC/DRSSTC/QCW multiphysics simulator, CUDA-accelerated
-- [lharpsensor](https://github.com/anarkiwi/lharpsensor) — laser harp time-of-flight sensor firmware
-- [Malaria](https://github.com/anarkiwi/Malaria) — multiprocessing with Mozzi across Arduinos on a PCM bus
-- [sp0256-al2-driver](https://github.com/anarkiwi/sp0256-al2-driver) — serial driver for the SP0256A-AL2 speech chip
-- [NixieBeta4](https://github.com/anarkiwi/NixieBeta4) — archive of the Ogi Lumen Nixie driver
-- [hilps2](https://github.com/anarkiwi/hilps2) — HP-HIL to PS/2 converter
+## Retrocomputing & reverse engineering
 
-## Video, vector & display
-- [rutt-etra-cv2](https://github.com/anarkiwi/rutt-etra-cv2) — Rutt/Etra scan processor rendering to video, oscilloscope XY audio or laser
-- [nbtvencoder](https://github.com/anarkiwi/nbtvencoder) — software televisor: NBTV encode/decode to WAV
-- [pyvmancer](https://github.com/anarkiwi/pyvmancer) — Python driver for the LZX Videomancer
-- [syncsummoner](https://github.com/anarkiwi/syncsummoner) — Videomancer characterization and generative offline video
-- [vekterm](https://github.com/anarkiwi/vekterm) — baremetal PiTrex receiver drawing USB-DVG/vecterm vectors on a real Vectrex
-- [pyvterm](https://github.com/anarkiwi/pyvterm) — drives a PiTrex/Vectrex from Python over serial
-- [pyiglasses](https://github.com/anarkiwi/pyiglasses) — drivers for the 1995 Virtual i-O i-glasses! HMD: 3D video encoder, head tracker
-- [camgrab](https://github.com/anarkiwi/camgrab) — grab and annotate RTSP camera snapshots
-- [docker-nv-optical](https://github.com/anarkiwi/docker-nv-optical) — CUDA images for GPU video: FFmpeg with NVENC/NVDEC, OpenCV
-- [cv2-cuda-test](https://github.com/anarkiwi/cv2-cuda-test) — builds OpenCV with CUDA and smoke-tests GPU support
-
-## FPGA
-- [reefervole](https://github.com/anarkiwi/reefervole) — LiteX dev framework for the Colorlight 5A-75B (Lattice ECP5), all-open-source flow
-- [c0neify](https://github.com/anarkiwi/c0neify) — DeMiSTify target so MiST cores run on the Commodore One
-
-## 6502 reverse engineering
+### 6502 reverse engineering
 - [deity-informant](https://github.com/anarkiwi/deity-informant) — NMOS 6510 toolkit: P-Code with illegal opcodes, Ghidra SLEIGH module, VM, machine code to structured C99
 - [jennings](https://github.com/anarkiwi/jennings) — py65-compatible MPU and assembler, cycle-exact illegal opcodes on a native core
 - [cloudchaymber](https://github.com/anarkiwi/cloudchaymber) — 6502/6510 instruction semantics and value flow, Rust core
@@ -87,19 +56,7 @@ Engineer/experimenter — 14 yrs at Google (network research/SDN), independent s
 - [undubcrt](https://github.com/anarkiwi/undubcrt) — control map and reverse engineering of the dubcrt cartridge
 - [nybulah](https://github.com/anarkiwi/nybulah) — raw-track imaging/writing of copy-protected disks on 1541/1571/1581 drives
 
-## Other CPUs & emulation
-- [m68hc11](https://github.com/anarkiwi/m68hc11) — cycle-counting 68HC11 emulator
-- [pyvacs](https://github.com/anarkiwi/pyvacs) — Signetics 2650 assembler, disassembler and emulator
-- [docker-fs-uae](https://github.com/anarkiwi/docker-fs-uae) — FS-UAE Amiga emulator and launcher in a container
-- [pocketrechip](https://github.com/anarkiwi/pocketrechip) — reflash a NextThing PocketCHIP with current Debian
-
-## KIM-1
-- [kimtape](https://github.com/anarkiwi/kimtape) — "tape" loader for PAL-II KIM-1 replicas
-- [kimdos](https://github.com/anarkiwi/kimdos) — Commodore IEC disk access library and shell, with JiffyDOS
-- [kimformer](https://github.com/anarkiwi/kimformer) — Z-machine interpreter: plays Zork from SD card
-- [kimulator](https://github.com/anarkiwi/kimulator) — KIM-1 simulator with an IEC disk drive model
-
-## C64 hardware & software
+### C64 hardware & software
 - [Vessel](https://github.com/anarkiwi/vessel) — high-performance user-port MIDI interface
 - [vmp](https://github.com/anarkiwi/vmp) — Vessel MIDI Player: the C64 as a multi-channel MIDI synth
 - [vap](https://github.com/anarkiwi/vap) — Vessel ASID Player: remote SID register access over MIDI SysEx
@@ -118,11 +75,7 @@ Engineer/experimenter — 14 yrs at Google (network research/SDN), independent s
 - [wav2tapsp](https://github.com/anarkiwi/wav2tapsp) — cassette WAV recordings to `.tap`
 - [docker-opencbm](https://github.com/anarkiwi/docker-opencbm) — OpenCBM with ZoomFloppy support in a container
 
-## SID music: formats & analysis
-- [unitracker](https://github.com/anarkiwi/unitracker) — lifts tunes from any supported tracker to a player-agnostic document, with a generic optimiser
-- [unitracker-grammar](https://github.com/anarkiwi/unitracker-grammar) — Lark grammar, parser and expression language for the document
-- [unitracker-player](https://github.com/anarkiwi/unitracker-player) — plays documents to SID register frames and builds `.sid` files
-- [unitracker-learn](https://github.com/anarkiwi/unitracker-learn) — language model learnability, tokenization and grammar-constrained decoding
+### SID music: formats & analysis
 - [pysidtracker](https://github.com/anarkiwi/pysidtracker) — shared base for the tracker parsers; playroutine detection by emulation
 - Pure-Python tracker readers/players: [pygoattracker](https://github.com/anarkiwi/pygoattracker) (GoatTracker 2), [pysidwizard](https://github.com/anarkiwi/pysidwizard) (SID-Wizard), [pydefmon](https://github.com/anarkiwi/pydefmon) (defMON), [pymusicassembler](https://github.com/anarkiwi/pymusicassembler) (Music Assembler), [pydmcsid](https://github.com/anarkiwi/pydmcsid) (DMC), [pyjch](https://github.com/anarkiwi/pyjch) (JCH NewPlayer), [pysoundmonitor](https://github.com/anarkiwi/pysoundmonitor) (SoundMonitor), [pyfuturecomposer](https://github.com/anarkiwi/pyfuturecomposer) (FutureComposer)
 - [pypsid](https://github.com/anarkiwi/pypsid) — read, write and check PSID/RSID `.sid` files
@@ -132,7 +85,48 @@ Engineer/experimenter — 14 yrs at Google (network research/SDN), independent s
 - [docker-sidplayfp](https://github.com/anarkiwi/docker-sidplayfp) — sidplayfp as a container image
 - [sid-digi](https://github.com/anarkiwi/sid-digi) — reference for SID sample playback techniques
 - [pysidstation](https://github.com/anarkiwi/pysidstation) — Elektron SidStation patch reader/writer
-- [desidulate](https://github.com/anarkiwi/desidulate) — pandas-based tools for analyzing SID register logs (archived)
+
+### KIM-1
+- [kimtape](https://github.com/anarkiwi/kimtape) — "tape" loader for PAL-II KIM-1 replicas
+- [kimdos](https://github.com/anarkiwi/kimdos) — Commodore IEC disk access library and shell, with JiffyDOS
+- [kimformer](https://github.com/anarkiwi/kimformer) — Z-machine interpreter: plays Zork from SD card
+- [kimulator](https://github.com/anarkiwi/kimulator) — KIM-1 simulator with an IEC disk drive model
+
+### Vectrex
+- [vekterm](https://github.com/anarkiwi/vekterm) — baremetal PiTrex receiver drawing USB-DVG/vecterm vectors on a real Vectrex
+- [pyvterm](https://github.com/anarkiwi/pyvterm) — drives a PiTrex/Vectrex from Python over serial
+
+### Other machines & CPUs
+- [m68hc11](https://github.com/anarkiwi/m68hc11) — cycle-counting 68HC11 emulator
+- [pyvacs](https://github.com/anarkiwi/pyvacs) — Signetics 2650 assembler, disassembler and emulator
+- [docker-fs-uae](https://github.com/anarkiwi/docker-fs-uae) — FS-UAE Amiga emulator and launcher in a container
+- [pocketrechip](https://github.com/anarkiwi/pocketrechip) — reflash a NextThing PocketCHIP with current Debian
+- [NixieBeta4](https://github.com/anarkiwi/NixieBeta4) — archive of the Ogi Lumen Nixie driver
+- [hilps2](https://github.com/anarkiwi/hilps2) — HP-HIL to PS/2 converter
+
+## Tesla coils
+- [chime_red2](https://github.com/anarkiwi/chime_red2) — CHIME RED II, a MIDI-driven musical Tesla coil controller
+- [midivoder](https://github.com/anarkiwi/midivoder) — voice to multi-channel MIDI vocoder, sings through the coil
+- [third-light](https://github.com/anarkiwi/third-light) — SSTC/DRSSTC/QCW multiphysics simulator, CUDA-accelerated
+
+## Instruments
+- [lharpsensor](https://github.com/anarkiwi/lharpsensor) — laser harp time-of-flight sensor firmware
+- [Malaria](https://github.com/anarkiwi/Malaria) — multiprocessing with Mozzi across Arduinos on a PCM bus
+- [sp0256-al2-driver](https://github.com/anarkiwi/sp0256-al2-driver) — serial driver for the SP0256A-AL2 speech chip
+
+## Video & display
+- [rutt-etra-cv2](https://github.com/anarkiwi/rutt-etra-cv2) — Rutt/Etra scan processor rendering to video, oscilloscope XY audio or laser
+- [nbtvencoder](https://github.com/anarkiwi/nbtvencoder) — software televisor: NBTV encode/decode to WAV
+- [pyvmancer](https://github.com/anarkiwi/pyvmancer) — Python driver for the LZX Videomancer
+- [syncsummoner](https://github.com/anarkiwi/syncsummoner) — Videomancer characterization and generative offline video
+- [pyiglasses](https://github.com/anarkiwi/pyiglasses) — drivers for the 1995 Virtual i-O i-glasses! HMD: 3D video encoder, head tracker
+- [camgrab](https://github.com/anarkiwi/camgrab) — grab and annotate RTSP camera snapshots
+- [docker-nv-optical](https://github.com/anarkiwi/docker-nv-optical) — CUDA images for GPU video: FFmpeg with NVENC/NVDEC, OpenCV
+- [cv2-cuda-test](https://github.com/anarkiwi/cv2-cuda-test) — builds OpenCV with CUDA and smoke-tests GPU support
+
+## FPGA
+- [reefervole](https://github.com/anarkiwi/reefervole) — LiteX dev framework for the Colorlight 5A-75B (Lattice ECP5), all-open-source flow
+- [c0neify](https://github.com/anarkiwi/c0neify) — DeMiSTify target so MiST cores run on the Commodore One
 
 ## ML & GPU builds
 - [sentinel-solver](https://github.com/anarkiwi/sentinel-solver) — ROM-faithful model and search player for *The Sentinel*
@@ -156,8 +150,6 @@ Engineer/experimenter — 14 yrs at Google (network research/SDN), independent s
 - [docker-apt-cacher-ng](https://github.com/anarkiwi/docker-apt-cacher-ng), [cache-warmer](https://github.com/anarkiwi/cache-warmer) — apt-cacher-ng image and scheduled cache warmer
 - [bespokeprompusher](https://github.com/anarkiwi/bespokeprompusher) — polls SNMP, UPS, solar, router and PDU devices into a Prometheus Pushgateway
 - [sleepypid](https://github.com/anarkiwi/sleepypid) — Sleepy Pi power-management daemon and firmware with Prometheus metrics
-- [confused](https://github.com/anarkiwi/confused) — FUSE filesystem confuser (archived)
-- [atomgccpuzzle](https://github.com/anarkiwi/atomgccpuzzle) — reproducer for an Ubuntu gcc-9 bug (archived)
 - [pscream](https://github.com/anarkiwi/pscream) — BST prime number generator
 
 ## Writing
