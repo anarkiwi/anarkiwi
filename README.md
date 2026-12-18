@@ -6,8 +6,8 @@ Engineer/experimenter — 14 yrs at Google (network research/SDN), independent s
 
 | Theme | Start with |
 | --- | --- |
-| [Networking & SDN](#networking--sdn) | [FAUCET](https://github.com/faucetsdn/faucet), [dovesnap](https://github.com/anarkiwi/dovesnap), [colatrl](https://github.com/colatrl/colatrl) |
-| [RF, SDR & radar](#rf-sdr--radar) | [gamutRF](https://github.com/IQTLabs/gamutRF), [samples2djidroneid](https://github.com/anarkiwi/samples2djidroneid), [canny-valley](https://github.com/anarkiwi/canny-valley) |
+| [Networking & SDN](#networking--sdn) | [FAUCET](https://github.com/c65sdn/faucet), [dovesnap](https://github.com/anarkiwi/dovesnap), [colatrl](https://github.com/colatrl/colatrl) |
+| [RF, SDR & radar](#rf-sdr--radar) | [sdrstream](https://github.com/anarkiwi/sdrstream), [samples2djidroneid](https://github.com/anarkiwi/samples2djidroneid), [canny-valley](https://github.com/anarkiwi/canny-valley) |
 | [Retrocomputing & reverse engineering](#retrocomputing--reverse-engineering) | [6502 reverse engineering](#6502-reverse-engineering) · [C64 hardware & software](#c64-hardware--software) · [SID music: formats & analysis](#sid-music-formats--analysis) · [KIM-1](#kim-1) · [Vectrex](#vectrex) · [Other machines & CPUs](#other-machines--cpus) |
 | [Tesla coils](#tesla-coils) | [chime_red2](https://github.com/anarkiwi/chime_red2), [third-light](https://github.com/anarkiwi/third-light) |
 | [Instruments](#instruments) | [lharpsensor](https://github.com/anarkiwi/lharpsensor), [Malaria](https://github.com/anarkiwi/Malaria) |
@@ -19,9 +19,7 @@ Engineer/experimenter — 14 yrs at Google (network research/SDN), independent s
 | [Writing](#writing) | [*Faucet: Deploying SDN in the Enterprise*](https://queue.acm.org/detail.cfm?id=3015763) |
 
 ## Networking & SDN
-- [FAUCET](https://github.com/faucetsdn/faucet) — production OpenFlow controller; founding contributor. Deployed/cited by [NATO STO coalition tactical networks](https://www.sto.nato.int/document/a-software-defined-networking-architecture-for-coalition-tactical-military-networks/) (ICMCIS 2025), [Sandia National Laboratories](https://conference.faucet.nz/assets/files/Timothy+Toole+-+FAUCET+at+Sandia+National+Laboratories.pdf) (2019), [IQT Labs *Defensive 5G*](https://forum.defcon.org/filedata/fetch?id=243179&d=1660004109) (DEF CON 30, 2022)
-- [dovesnap](https://github.com/anarkiwi/dovesnap) — Docker OVS network plugin for FAUCET
-- [faucetconfrpc](https://github.com/anarkiwi/faucetconfrpc) — RPC for FAUCET config files
+- [FAUCET](https://github.com/c65sdn/faucet) — production OpenFlow controller; founding contributor. With [c65of](https://github.com/c65sdn/c65of) (dependency-free OpenFlow 1.3 library replacing os-ken), [chewie](https://github.com/c65sdn/chewie) (802.1X), [beka](https://github.com/c65sdn/beka) (BGP), [dovesnap](https://github.com/anarkiwi/dovesnap) (Docker OVS network plugin), [faucetconfrpc](https://github.com/anarkiwi/faucetconfrpc) (config RPC). Deployed/cited by [NATO STO coalition tactical networks](https://www.sto.nato.int/document/a-software-defined-networking-architecture-for-coalition-tactical-military-networks/) (ICMCIS 2025), [Sandia National Laboratories](https://conference.faucet.nz/assets/files/Timothy+Toole+-+FAUCET+at+Sandia+National+Laboratories.pdf) (2019), [IQT Labs *Defensive 5G*](https://forum.defcon.org/filedata/fetch?id=243179&d=1660004109) (DEF CON 30, 2022)
 - [colatrl](https://github.com/colatrl/colatrl) — eBPF [CLAT](https://datatracker.ietf.org/doc/html/rfc6877)/464XLAT, originally by Maciej Żenczykowski
 - [tshark2pandas](https://github.com/anarkiwi/tshark2pandas) — tshark JSON straight into pandas
 - [docker-openvpn](https://github.com/anarkiwi/docker-openvpn) — thin, config-mounted OpenVPN server image
@@ -29,7 +27,6 @@ Engineer/experimenter — 14 yrs at Google (network research/SDN), independent s
 - [Wireshark](https://www.wireshark.org) — contributor (IPDC dissector, Lucent/Ascend trace parsing)
 
 ## RF, SDR & radar
-- [gamutRF](https://github.com/IQTLabs/gamutRF) — SDR scanner/collector with RF signal classification; maintainer
 - [sdrstream](https://github.com/anarkiwi/sdrstream) — daemon that owns SDRs and streams samples over ZeroMQ/rtl_tcp, controlled by gRPC
 - [samples2djidroneid](https://github.com/anarkiwi/samples2djidroneid) — decode DJI DroneID from I/Q samples
 - [canny-valley](https://github.com/anarkiwi/canny-valley) — Linux control, signal processing and rail SAR imaging for a 2.4 GHz FMCW radar kit
@@ -57,12 +54,7 @@ Engineer/experimenter — 14 yrs at Google (network research/SDN), independent s
 - [nybulah](https://github.com/anarkiwi/nybulah) — raw-track imaging/writing of copy-protected disks on 1541/1571/1581 drives
 
 ### C64 hardware & software
-- [Vessel](https://github.com/anarkiwi/vessel) — high-performance user-port MIDI interface
-- [vmp](https://github.com/anarkiwi/vmp) — Vessel MIDI Player: the C64 as a multi-channel MIDI synth
-- [vap](https://github.com/anarkiwi/vap) — Vessel ASID Player: remote SID register access over MIDI SysEx
-- [vvf](https://github.com/anarkiwi/vvf) — MIDI-controllable port of Vicficken
-- [vesselasid](https://github.com/anarkiwi/vesselasid) — Python ASID client with remote code execution extensions
-- [defmonv](https://github.com/anarkiwi/defmonv) — patches defMON to be a MIDI clock master over Vessel
+- [Vessel](https://github.com/anarkiwi/vessel) — high-performance user-port MIDI interface. With [vmp](https://github.com/anarkiwi/vmp) (multi-channel MIDI synth), [vap](https://github.com/anarkiwi/vap) (ASID player: remote SID register access), [vvf](https://github.com/anarkiwi/vvf) (MIDI-controllable Vicficken), [vesselasid](https://github.com/anarkiwi/vesselasid) (Python ASID client), [defmonv](https://github.com/anarkiwi/defmonv) (defMON as MIDI clock master)
 - [midi2c64joy](https://github.com/anarkiwi/midi2c64joy) — MIDI to joystick adapter
 - [ulytiterm](https://github.com/anarkiwi/ulytiterm) — VT102/ANSI terminal over Ultimate TCP or a 6551 ACIA, with REU scrollback
 - [asid-vice](https://github.com/anarkiwi/asid-vice) — VICE with ASID support
