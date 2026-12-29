@@ -1,0 +1,109 @@
+repo,section,subsection
+jennings,"Reverse engineering and embedded development",jennings suite: high-performance 6502 with illegal opcodes
+dejennings,"Reverse engineering and embedded development",jennings suite: high-performance 6502 with illegal opcodes
+jennings-handler,"Reverse engineering and embedded development",jennings suite: high-performance 6502 with illegal opcodes
+cloudchaymber,"Reverse engineering and embedded development",jennings suite: high-performance 6502 with illegal opcodes
+awhbitahl,"Reverse engineering and embedded development",jennings suite: high-performance 6502 with illegal opcodes
+darc-cyty,"Reverse engineering and embedded development",jennings suite: high-performance 6502 with illegal opcodes
+wayward-eagle,"Reverse engineering and embedded development",jennings suite: high-performance 6502 with illegal opcodes
+deity-informant,"Reverse engineering and embedded development",jennings suite: high-performance 6502 with illegal opcodes
+vagrant-moses,"Reverse engineering and embedded development",jennings suite: high-performance 6502 with illegal opcodes
+levytayshun,"Reverse engineering and embedded development",jennings suite: high-performance 6502 with illegal opcodes
+stairclymer,"Reverse engineering and embedded development",jennings suite: high-performance 6502 with illegal opcodes
+gravity-inversion,"Reverse engineering and embedded development",jennings suite: high-performance 6502 with illegal opcodes
+deity-informant-ir,"Reverse engineering and embedded development",Deity Informant libraries
+deity-informant-6502,"Reverse engineering and embedded development",Deity Informant libraries
+deity-informant-z80,"Reverse engineering and embedded development",Deity Informant libraries
+deity-informant-evidence,"Reverse engineering and embedded development",Deity Informant libraries
+deity-informant-analysis,"Reverse engineering and embedded development",Deity Informant libraries
+deity-informant-memory,"Reverse engineering and embedded development",Deity Informant libraries
+deity-informant-emitc,"Reverse engineering and embedded development",Deity Informant libraries
+ulytiterm,"Reverse engineering and embedded development",Commodore 64
+asid-vice,"Reverse engineering and embedded development",Commodore 64
+revice,"Reverse engineering and embedded development",Commodore 64
+nybulah,"Reverse engineering and embedded development",Commodore 64
+xumer,"Reverse engineering and embedded development",Commodore 64
+undefmon,"Reverse engineering and embedded development",Commodore 64
+undubcrt,"Reverse engineering and embedded development",Commodore 64
+pydexomizer,"Reverse engineering and embedded development",Commodore 64
+pynuvie,"Reverse engineering and embedded development",Commodore 64
+wav2tapsp,"Reverse engineering and embedded development",Commodore 64
+vice-driver,"Reverse engineering and embedded development",Commodore 64
+headlessvice,"Reverse engineering and embedded development",Commodore 64
+kimtape,"Reverse engineering and embedded development",KIM-1
+kimdos,"Reverse engineering and embedded development",KIM-1
+kimformer,"Reverse engineering and embedded development",KIM-1
+kimulator,"Reverse engineering and embedded development",KIM-1
+m68hc11,"Reverse engineering and embedded development",Other machines and CPUs
+pyvacs,"Reverse engineering and embedded development",Other machines and CPUs
+amirebound,"Reverse engineering and embedded development",Other machines and CPUs
+fpu060,"Reverse engineering and embedded development",Other machines and CPUs
+pocketrechip,"Reverse engineering and embedded development",Other machines and CPUs
+concerto-dev,"Reverse engineering and embedded development",Other machines and CPUs
+dezorkify,"Reverse engineering and embedded development",Other machines and CPUs
+sentinel-solver,"Reverse engineering and embedded development",Game solvers
+invisisolver,"Reverse engineering and embedded development",Game solvers
+vessel,"Computer music and sound synthesis",Vessel C64 MIDI interface
+vmp,"Computer music and sound synthesis",Vessel C64 MIDI interface
+vap,"Computer music and sound synthesis",Vessel C64 MIDI interface
+vvf,"Computer music and sound synthesis",Vessel C64 MIDI interface
+vesselasid,"Computer music and sound synthesis",Vessel C64 MIDI interface
+defmonv,"Computer music and sound synthesis",Vessel C64 MIDI interface
+sid-wizard-vessel,"Computer music and sound synthesis",Vessel C64 MIDI interface
+pysidtracker,"Computer music and sound synthesis",SID trackers and players
+pypsid,"Computer music and sound synthesis",SID trackers and players
+pygoattracker,"Computer music and sound synthesis",SID trackers and players
+pysidwizard,"Computer music and sound synthesis",SID trackers and players
+pydefmon,"Computer music and sound synthesis",SID trackers and players
+pymusicassembler,"Computer music and sound synthesis",SID trackers and players
+pydmcsid,"Computer music and sound synthesis",SID trackers and players
+pyfuturecomposer,"Computer music and sound synthesis",SID trackers and players
+pyjch,"Computer music and sound synthesis",SID trackers and players
+pysoundmonitor,"Computer music and sound synthesis",SID trackers and players
+hvsc-tracker-catalog,"Computer music and sound synthesis",SID trackers and players
+defmon-driver,"Computer music and sound synthesis",SID trackers and players
+sidwizard-driver,"Computer music and sound synthesis",SID trackers and players
+sidtrace,"Computer music and sound synthesis",SID trackers and players
+pylibresidfp,"Computer music and sound synthesis",SID trackers and players
+pysidstation,"Computer music and sound synthesis",SID trackers and players
+chime_red2,"Computer music and sound synthesis",Tesla coils
+midivoder,"Computer music and sound synthesis",Tesla coils
+third-light,"Computer music and sound synthesis",Tesla coils
+pysigsaly,"Computer music and sound synthesis",Speech
+sp0256-al2-driver,"Computer music and sound synthesis",Speech
+c65sdn/faucet,"Software defined networking",FAUCET
+c65sdn/c65of,"Software defined networking",FAUCET
+c65sdn/chewie,"Software defined networking",FAUCET
+c65sdn/beka,"Software defined networking",FAUCET
+dovesnap,"Software defined networking",FAUCET
+faucetconfrpc,"Software defined networking",FAUCET
+colatrl/colatrl,"Software defined networking",Tools
+tshark2pandas,"Software defined networking",Tools
+lookout,"Infrastructure and monitoring",
+canny-valley,"RF, SDR and radar",
+sdrstream,"RF, SDR and radar",
+pic2iq,"RF, SDR and radar",
+grclyify,"RF, SDR and radar",
+mbt,"RF, SDR and radar",
+reefervole,"Video synthesis and FPGA",FPGA
+c0neify,"Video synthesis and FPGA",FPGA
+pyvmancer,"Video synthesis and FPGA",Video
+syncsummoner,"Video synthesis and FPGA",Video
+monogreen,"Video synthesis and FPGA",Video
+rutt-etra-cv2,"Video synthesis and FPGA",Video
+nbtvencoder,"Video synthesis and FPGA",Video
+pyiglasses,"Video synthesis and FPGA",Video
+vekterm,"Video synthesis and FPGA",Vectrex
+pyvterm,"Video synthesis and FPGA",Vectrex
+agent-guards,"Agentic software engineering",Agent containers and guards
+claude,"Agentic software engineering",Agent containers and guards
+chatgpt,"Agentic software engineering",Agent containers and guards
+openagent,"Agentic software engineering",Agent containers and guards
+pysayme,"Agentic software engineering",Code quality
+pyteastrainer,"Agentic software engineering",Code quality
+pyfixturecache,"Agentic software engineering",Code quality
+virtuous-cycles,"Agentic software engineering",Code quality
+stoneburner,"Agentic software engineering",Experiment and compute management
+stoneburner-mlir,"Agentic software engineering",Experiment and compute management
+gateburner,"Agentic software engineering",Experiment and compute management
+forward-fashion,"Agentic software engineering",Experiment and compute management
