@@ -158,6 +158,7 @@ Tesla coils:
 - [sdrstream](https://github.com/anarkiwi/sdrstream) — SDR daemon streaming samples between RTL-SDR, bladeRF, USRP or SoapySDR devices and the network over gRPC
 - [pic2iq](https://github.com/anarkiwi/pic2iq) — Image to I/Q sample converter whose spectrogram shows the image
 - [grclyify](https://github.com/anarkiwi/grclyify) — CLI wrapper for generated GNU Radio flowgraphs: override variables and cap runtime
+- [mbt](https://github.com/anarkiwi/mbt) — Arduino based LoRa water tank sensor.
 
 ### Video synthesis and FPGA
 #### FPGA
@@ -166,7 +167,7 @@ Tesla coils:
 #### Video
 - [pyvmancer](https://github.com/anarkiwi/pyvmancer) — Python driver for the LZX Videomancer
 - [syncsummoner](https://github.com/anarkiwi/syncsummoner) — Automated characterization and generative video processing for the LZX Videomancer
-- [monogreen](https://github.com/anarkiwi/monogreen) — Monogrid: an 80x25 green character-screen visual instrument for the LZX Videomancer
+- [monogreen](https://github.com/anarkiwi/monogreen) — Monogreen: an 80x25 green character-screen visual instrument for the LZX Videomancer
 - [rutt-etra-cv2](https://github.com/anarkiwi/rutt-etra-cv2) — Rutt/Etra scan processor as an OpenCV filter
 - [nbtvencoder](https://github.com/anarkiwi/nbtvencoder) — Software televisor: NBTV (narrow-bandwidth television) encoder and decoder to WAV
 - [pyiglasses](https://github.com/anarkiwi/pyiglasses) — 3D video encoder and head tracker driver for the 1995 Virtual i-O i-glasses
@@ -187,6 +188,7 @@ Tesla coils:
 - [virtuous-cycles](https://github.com/anarkiwi/virtuous-cycles) — Code metric budgets that can only get stricter
 #### Experiment and compute management
 - [stoneburner](https://github.com/anarkiwi/stoneburner) — Experiment ledger that keeps agents improving algorithms across sessions and conflicting metrics
+- [stoneburner-mlir](https://github.com/anarkiwi/stoneburner-mlir) — Search MLIR pass pipelines with project-specific correctness checks and paired Stoneburner measurements.
 - [gateburner](https://github.com/anarkiwi/gateburner) — Bounded pipelines with CPU pools, optional CUDA and shared arrays, so agents use every core
 - [forward-fashion](https://github.com/anarkiwi/forward-fashion) — CUDA Graph auditor: dead results, repeated operations, redundant waits and fusion opportunities
 <!-- research-areas:end -->

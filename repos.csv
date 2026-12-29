@@ -77,6 +77,7 @@ canny-valley,"RF, SDR and radar",
 sdrstream,"RF, SDR and radar",
 pic2iq,"RF, SDR and radar",
 grclyify,"RF, SDR and radar",
+mbt,"RF, SDR and radar",
 reefervole,"Video synthesis and FPGA",FPGA
 c0neify,"Video synthesis and FPGA",FPGA
 pyvmancer,"Video synthesis and FPGA",Video
@@ -96,5 +97,6 @@ pyteastrainer,"Agentic software engineering",Code quality
 pyfixturecache,"Agentic software engineering",Code quality
 virtuous-cycles,"Agentic software engineering",Code quality
 stoneburner,"Agentic software engineering",Experiment and compute management
+stoneburner-mlir,"Agentic software engineering",Experiment and compute management
 gateburner,"Agentic software engineering",Experiment and compute management
 forward-fashion,"Agentic software engineering",Experiment and compute management
