@@ -73,7 +73,6 @@ Tesla coils:
 - [vagrant-moses](https://github.com/anarkiwi/vagrant-moses) — Standalone C64 machine model: memory map, banked bus, VIC-II, CIAs, cycle-exact 6510, KERNAL traps
 - [stairclymer](https://github.com/anarkiwi/stairclymer) — 6502 superoptimiser over cloudchaymber's semantics
 - [gravity-inversion](https://github.com/anarkiwi/gravity-inversion) — C64 SID playroutines lifted to C
-- [unitracker-sm](https://github.com/anarkiwi/unitracker-sm) — Recover tracker player state machines from C lifted by Deity Informant and express them as tables, cells and rules
 #### Deity Informant: 6502, 6510 and Z80 to C
 - [deity-informant](https://github.com/anarkiwi/deity-informant) — 6502 to C decompiler: lifts certified run facts and a memory model to plain C
 - [deity-informant-ir](https://github.com/anarkiwi/deity-informant-ir) — Typed program snapshots for exchanging instruction effects, execution evidence and analysis between Rust and Python
