@@ -40,7 +40,7 @@ Tesla coils:
 ### Research areas
 - [Reverse engineering and embedded development](#reverse-engineering-and-embedded-development)
   - [jennings suite: high-performance 6502 with illegal opcodes](#jennings-suite-high-performance-6502-with-illegal-opcodes)
-  - [Deity Informant libraries](#deity-informant-libraries)
+  - [Deity Informant: 6502, 6510 and Z80 to C](#deity-informant-6502-6510-and-z80-to-c)
   - [Commodore 64](#commodore-64)
   - [KIM-1](#kim-1)
   - [Other machines and CPUs](#other-machines-and-cpus)
@@ -69,16 +69,13 @@ Tesla coils:
 - [jennings](https://github.com/anarkiwi/jennings) — High-performance py65-compatible 6502/6510 MPU and assembler with cycle-exact illegal opcodes
 - [dejennings](https://github.com/anarkiwi/dejennings) — 6502/6510 disassembler for C64 programs, with source that reassembles to the same bytes
 - [jennings-handler](https://github.com/anarkiwi/jennings-handler) — C64 reverse-engineering app: disassemble, run, debug and trace programs, SID tunes and media
-- [cloudchaymber](https://github.com/anarkiwi/cloudchaymber) — 6502 semantics and static analysis: opcode tables, P-Code, control flow, value sets, SLEIGH
-- [awhbitahl](https://github.com/anarkiwi/awhbitahl) — Certified run facts for 6502 programs: provenance, orbits, certificates and coverage
-- [darc-cyty](https://github.com/anarkiwi/darc-cyty) — Memory model recovery for 6502 programs: tables, extents, records, pointers and mirrors
 - [c-clearly](https://github.com/anarkiwi/c-clearly) — Machine-independent C readability rewrites and census
-- [deity-informant](https://github.com/anarkiwi/deity-informant) — 6502 to C decompiler: lifts certified run facts and a memory model to plain C
 - [vagrant-moses](https://github.com/anarkiwi/vagrant-moses) — Standalone C64 machine model: memory map, banked bus, VIC-II, CIAs, cycle-exact 6510, KERNAL traps
-- [levytayshun](https://github.com/anarkiwi/levytayshun) — C64 device model and host for lifting 6502 code to C
 - [stairclymer](https://github.com/anarkiwi/stairclymer) — 6502 superoptimiser over cloudchaymber's semantics
 - [gravity-inversion](https://github.com/anarkiwi/gravity-inversion) — C64 SID playroutines lifted to C
-#### Deity Informant libraries
+- [unitracker-sm](https://github.com/anarkiwi/unitracker-sm) — Recover tracker player state machines from C lifted by Deity Informant and express them as tables, cells and rules
+#### Deity Informant: 6502, 6510 and Z80 to C
+- [deity-informant](https://github.com/anarkiwi/deity-informant) — 6502 to C decompiler: lifts certified run facts and a memory model to plain C
 - [deity-informant-ir](https://github.com/anarkiwi/deity-informant-ir) — Typed program snapshots for exchanging instruction effects, execution evidence and analysis between Rust and Python
 - [deity-informant-6502](https://github.com/anarkiwi/deity-informant-6502) — NMOS 6502 and 6510 instruction templates, reference execution and data dependencies for Deity Informant in Rust and Python
 - [deity-informant-z80](https://github.com/anarkiwi/deity-informant-z80) — Instruction effects and ordered access sites for a subset of the Z80 in Deity Informant IR
