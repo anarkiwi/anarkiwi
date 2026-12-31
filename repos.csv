@@ -2,22 +2,18 @@ repo,section,subsection
 jennings,"Reverse engineering and embedded development",jennings suite: high-performance 6502 with illegal opcodes
 dejennings,"Reverse engineering and embedded development",jennings suite: high-performance 6502 with illegal opcodes
 jennings-handler,"Reverse engineering and embedded development",jennings suite: high-performance 6502 with illegal opcodes
-cloudchaymber,"Reverse engineering and embedded development",jennings suite: high-performance 6502 with illegal opcodes
-awhbitahl,"Reverse engineering and embedded development",jennings suite: high-performance 6502 with illegal opcodes
-darc-cyty,"Reverse engineering and embedded development",jennings suite: high-performance 6502 with illegal opcodes
 c-clearly,"Reverse engineering and embedded development",jennings suite: high-performance 6502 with illegal opcodes
-deity-informant,"Reverse engineering and embedded development",jennings suite: high-performance 6502 with illegal opcodes
 vagrant-moses,"Reverse engineering and embedded development",jennings suite: high-performance 6502 with illegal opcodes
-levytayshun,"Reverse engineering and embedded development",jennings suite: high-performance 6502 with illegal opcodes
 stairclymer,"Reverse engineering and embedded development",jennings suite: high-performance 6502 with illegal opcodes
 gravity-inversion,"Reverse engineering and embedded development",jennings suite: high-performance 6502 with illegal opcodes
-deity-informant-ir,"Reverse engineering and embedded development",Deity Informant libraries
-deity-informant-6502,"Reverse engineering and embedded development",Deity Informant libraries
-deity-informant-z80,"Reverse engineering and embedded development",Deity Informant libraries
-deity-informant-evidence,"Reverse engineering and embedded development",Deity Informant libraries
-deity-informant-analysis,"Reverse engineering and embedded development",Deity Informant libraries
-deity-informant-memory,"Reverse engineering and embedded development",Deity Informant libraries
-deity-informant-emitc,"Reverse engineering and embedded development",Deity Informant libraries
+deity-informant,"Reverse engineering and embedded development","Deity Informant: 6502, 6510 and Z80 to C"
+deity-informant-ir,"Reverse engineering and embedded development","Deity Informant: 6502, 6510 and Z80 to C"
+deity-informant-6502,"Reverse engineering and embedded development","Deity Informant: 6502, 6510 and Z80 to C"
+deity-informant-z80,"Reverse engineering and embedded development","Deity Informant: 6502, 6510 and Z80 to C"
+deity-informant-evidence,"Reverse engineering and embedded development","Deity Informant: 6502, 6510 and Z80 to C"
+deity-informant-analysis,"Reverse engineering and embedded development","Deity Informant: 6502, 6510 and Z80 to C"
+deity-informant-memory,"Reverse engineering and embedded development","Deity Informant: 6502, 6510 and Z80 to C"
+deity-informant-emitc,"Reverse engineering and embedded development","Deity Informant: 6502, 6510 and Z80 to C"
 ulytiterm,"Reverse engineering and embedded development",Commodore 64
 asid-vice,"Reverse engineering and embedded development",Commodore 64
 revice,"Reverse engineering and embedded development",Commodore 64
