@@ -74,7 +74,7 @@ Tesla coils:
 - [stairclymer](https://github.com/anarkiwi/stairclymer) — 6502 superoptimiser over cloudchaymber's semantics
 - [gravity-inversion](https://github.com/anarkiwi/gravity-inversion) — C64 SID playroutines lifted to C
 #### Deity Informant: 6502, 6510 and Z80 to C
-- [deity-informant](https://github.com/anarkiwi/deity-informant) — 6502 to C decompiler: lifts certified run facts and a memory model to plain C
+- [deity-informant](https://github.com/anarkiwi/deity-informant) — Analyzes NMOS 6502, 6510 and Z80 machine code and translates it to C99 through a shared intermediate representation
 - [deity-informant-ir](https://github.com/anarkiwi/deity-informant-ir) — Typed program snapshots for exchanging instruction effects, execution evidence and analysis between Rust and Python
 - [deity-informant-6502](https://github.com/anarkiwi/deity-informant-6502) — NMOS 6502 and 6510 instruction templates, reference execution and data dependencies for Deity Informant in Rust and Python
 - [deity-informant-z80](https://github.com/anarkiwi/deity-informant-z80) — Instruction effects and ordered access sites for a subset of the Z80 in Deity Informant IR
