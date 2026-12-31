@@ -72,7 +72,7 @@ Tesla coils:
 - [cloudchaymber](https://github.com/anarkiwi/cloudchaymber) — 6502 semantics and static analysis: opcode tables, P-Code, control flow, value sets, SLEIGH
 - [awhbitahl](https://github.com/anarkiwi/awhbitahl) — Certified run facts for 6502 programs: provenance, orbits, certificates and coverage
 - [darc-cyty](https://github.com/anarkiwi/darc-cyty) — Memory model recovery for 6502 programs: tables, extents, records, pointers and mirrors
-- [wayward-eagle](https://github.com/anarkiwi/wayward-eagle) — Machine-independent C readability rewrites and census
+- [c-clearly](https://github.com/anarkiwi/c-clearly) — Machine-independent C readability rewrites and census
 - [deity-informant](https://github.com/anarkiwi/deity-informant) — 6502 to C decompiler: lifts certified run facts and a memory model to plain C
 - [vagrant-moses](https://github.com/anarkiwi/vagrant-moses) — Standalone C64 machine model: memory map, banked bus, VIC-II, CIAs, cycle-exact 6510, KERNAL traps
 - [levytayshun](https://github.com/anarkiwi/levytayshun) — C64 device model and host for lifting 6502 code to C
