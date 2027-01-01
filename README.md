@@ -63,6 +63,7 @@ Tesla coils:
   - [Agent containers and guards](#agent-containers-and-guards)
   - [Code quality](#code-quality)
   - [Experiment and compute management](#experiment-and-compute-management)
+- [Archived projects](#archived-projects)
 
 ### Reverse engineering and embedded development
 #### jennings suite: high-performance 6502 with illegal opcodes
@@ -78,6 +79,8 @@ Tesla coils:
 - [deity-informant-ir](https://github.com/anarkiwi/deity-informant-ir) — Typed program snapshots for exchanging instruction effects, execution evidence and analysis between Rust and Python
 - [deity-informant-6502](https://github.com/anarkiwi/deity-informant-6502) — NMOS 6502 and 6510 instruction templates, reference execution and data dependencies for Deity Informant in Rust and Python
 - [deity-informant-z80](https://github.com/anarkiwi/deity-informant-z80) — Instruction effects and ordered access sites for a subset of the Z80 in Deity Informant IR
+- [deity-informant-6809](https://github.com/anarkiwi/deity-informant-6809) — 6809 instruction effects for Deity Informant IR
+- [deity-informant-68000](https://github.com/anarkiwi/deity-informant-68000) — 68000 instruction effects for Deity Informant IR
 - [deity-informant-evidence](https://github.com/anarkiwi/deity-informant-evidence) — Collect execution traces, certify repeated calls and combine paths for machine-code lifting
 - [deity-informant-analysis](https://github.com/anarkiwi/deity-informant-analysis) — Dataflow analysis, graph traversal and integer domains for Rust and Python
 - [deity-informant-memory](https://github.com/anarkiwi/deity-informant-memory) — Recover memory objects, record fields and dispatch tables from program execution evidence
@@ -95,6 +98,7 @@ Tesla coils:
 - [wav2tapsp](https://github.com/anarkiwi/wav2tapsp) — Converter from WAV recordings of C64 cassette tapes to .tap files
 - [vice-driver](https://github.com/anarkiwi/vice-driver) — Python automation framework for driving C64 applications under VICE
 - [headlessvice](https://github.com/anarkiwi/headlessvice) — Docker image for headless VICE
+- [u2pctl](https://github.com/anarkiwi/u2pctl) — Manage 1541 Ultimate-II+ cartridges over Ethernet: discovery, configuration, files, drives and firmware staging
 #### KIM-1
 - [kimtape](https://github.com/anarkiwi/kimtape) — Paper-tape loader over the stock monitor for KIM-1 replicas
 - [kimdos](https://github.com/anarkiwi/kimdos) — Commodore IEC disk library and shell for the KIM-1: 1541/SD2IEC drives, with JiffyDOS
@@ -108,6 +112,8 @@ Tesla coils:
 - [pocketrechip](https://github.com/anarkiwi/pocketrechip) — Reflash tooling to put current Debian on a NextThing PocketCHIP
 - [concerto-dev](https://github.com/anarkiwi/concerto-dev) — Atari 7800 development tools for the Concerto flash cartridge: firmware patch, simulator, cartridge tests
 - [dezorkify](https://github.com/anarkiwi/dezorkify) — Z-machine disassembler and virtual machine for v3-8 story files, in Rust with Python bindings
+- [retrochipmap](https://github.com/anarkiwi/retrochipmap) — Hardware maps of retro machines for Python and Rust: chips, address decoding, banking and video timing
+- [retrochipformat](https://github.com/anarkiwi/retrochipformat) — Binary file layouts of retro machines for Python and Rust: cartridge, tape and music files
 #### Game solvers
 - [sentinel-solver](https://github.com/anarkiwi/sentinel-solver) — Automated solver for Geoff Crammond's The Sentinel
 - [invisisolver](https://github.com/anarkiwi/invisisolver) — Solver for V3 Z-machine stories: learns object transitions and checks plans by replay
@@ -175,6 +181,10 @@ Tesla coils:
 #### Video
 - [pyvmancer](https://github.com/anarkiwi/pyvmancer) — Python driver for the LZX Videomancer
 - [syncsummoner](https://github.com/anarkiwi/syncsummoner) — Automated characterization and generative video processing for the LZX Videomancer
+- [pyvidaesthetics](https://github.com/anarkiwi/pyvidaesthetics) — Perceptual video and audio metrics, flash analysis and novelty detection
+- [pyvidcapturectl](https://github.com/anarkiwi/pyvidcapturectl) — Multi-source video capture sessions, timelines and replay
+- [pyavermedia](https://github.com/anarkiwi/pyavermedia) — Linux GC553G2 controls and frame-accounted V4L2 recording
+- [pyatemctl](https://github.com/anarkiwi/pyatemctl) — Blackmagic ATEM Mini Pro ISO control over USB and Ethernet on Linux
 - [monogreen](https://github.com/anarkiwi/monogreen) — Monogreen: an 80x25 green character-screen visual instrument for the LZX Videomancer
 - [rutt-etra-cv2](https://github.com/anarkiwi/rutt-etra-cv2) — Rutt/Etra scan processor as an OpenCV filter
 - [nbtvencoder](https://github.com/anarkiwi/nbtvencoder) — Software televisor: NBTV (narrow-bandwidth television) encoder and decoder to WAV
@@ -197,6 +207,16 @@ Tesla coils:
 #### Experiment and compute management
 - [stoneburner](https://github.com/anarkiwi/stoneburner) — Experiment ledger that keeps agents improving algorithms across sessions and conflicting metrics
 - [stoneburner-mlir](https://github.com/anarkiwi/stoneburner-mlir) — Search MLIR pass pipelines with project-specific correctness checks and paired Stoneburner measurements.
+- [llvm-irbridge](https://github.com/anarkiwi/llvm-irbridge) — Read, transform and verify MLIR and run matched LLVM toolchains
 - [gateburner](https://github.com/anarkiwi/gateburner) — Bounded pipelines with CPU pools, optional CUDA and shared arrays, so agents use every core
 - [forward-fashion](https://github.com/anarkiwi/forward-fashion) — CUDA Graph auditor: dead results, repeated operations, redundant waits and fusion opportunities
+
+### Archived projects
+- [desidulate](https://github.com/anarkiwi/desidulate) — Tools for analyzing C64 SID music
+- [pipette](https://github.com/anarkiwi/pipette) — An SDN/NFV coprocessor controller.
+- [notnicetcp](https://github.com/anarkiwi/notnicetcp) — Make TCP worse
+- [confused](https://github.com/anarkiwi/confused) — A FUSE based filesystem confuser.
+- [gamutRF](https://github.com/IQTLabs/gamutRF) — An SDR orchestrated scanner and collector.
+- [samples2djidroneid](https://github.com/anarkiwi/samples2djidroneid) — DJI DroneID decoder from I/Q samples
+- [mt_rx_samples_to_file](https://github.com/anarkiwi/mt_rx_samples_to_file) — enhanced UHD rx_samples_to_file
 <!-- research-areas:end -->

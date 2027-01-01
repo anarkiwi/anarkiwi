@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
-"""Regenerate the research areas of README.md from repos.csv and GitHub descriptions."""
+"""Regenerate the research areas of README.md from repos.csv and GitHub descriptions.
+
+GitHub is the authority on names and archival: renamed repos are renamed in repos.csv,
+and archived repos are listed together after the research areas.
+"""
 
 import csv
 import json
@@ -9,27 +13,38 @@ import sys
 from itertools import groupby
 from pathlib import Path
 
-from tqdm import tqdm
-
 ROOT = Path(__file__).parent
 OWNER = "anarkiwi"
 START, END = "<!-- research-areas:start -->", "<!-- research-areas:end -->"
+ARCHIVED = "Archived projects"
 
 
-def describe(repo):
-    """Return (full name, description) of a public, unarchived, described repo."""
-    full = repo if "/" in repo else f"{OWNER}/{repo}"
-    info = json.loads(
-        subprocess.run(
-            ["gh", "api", f"repos/{full}"], check=True, capture_output=True, text=True
-        ).stdout
+def describe(repos):
+    """Return GitHub's record of each repo, in order, from one GraphQL query."""
+    fields = "nameWithOwner description isArchived isPrivate"
+    query = " ".join(
+        f"r{i}: repository(owner: {json.dumps(owner)}, name: {json.dumps(name)})"
+        f" {{ {fields} }}"
+        for i, (owner, name) in enumerate(
+            (f"{OWNER}/{repo}" if "/" not in repo else repo).split("/")
+            for repo in repos
+        )
     )
-    for key in ("private", "archived"):
-        if info[key]:
-            sys.exit(f"{full} is {key}")
-    if not info["description"]:
-        sys.exit(f"{full} has no GitHub description")
-    return full, info["description"].strip()
+    data = json.loads(
+        subprocess.run(
+            ["gh", "api", "graphql", "-f", f"query={{ {query} }}"],
+            check=True,
+            stdout=subprocess.PIPE,
+            text=True,
+        ).stdout
+    )["data"]
+    infos = [data[f"r{i}"] for i in range(len(repos))]
+    for info in infos:
+        if info["isPrivate"]:
+            sys.exit(f"{info['nameWithOwner']} is private")
+        if not info["description"]:
+            sys.exit(f"{info['nameWithOwner']} has no GitHub description")
+    return infos
 
 
 def link(title):
@@ -58,11 +73,25 @@ def render(rows):
 
 
 def main():
-    """Rewrite the marked region of README.md."""
-    with open(ROOT / "repos.csv", newline="", encoding="utf-8") as handle:
+    """Rewrite repos.csv with current names and the marked region of README.md."""
+    repos = ROOT / "repos.csv"
+    with open(repos, newline="", encoding="utf-8") as handle:
         rows = list(csv.DictReader(handle))
-    for row in tqdm(rows, desc="descriptions", unit="repo"):
-        row["name"], row["description"] = describe(row["repo"])
+    for row, info in zip(rows, describe([row["repo"] for row in rows])):
+        row["name"] = info["nameWithOwner"]
+        row["description"] = info["description"].strip()
+        row["archived"] = info["isArchived"]
+        row["repo"] = row["name"].removeprefix(f"{OWNER}/")
+    with open(repos, "w", newline="", encoding="utf-8") as handle:
+        writer = csv.DictWriter(
+            handle, ["repo", "section", "subsection"], extrasaction="ignore"
+        )
+        writer.writeheader()
+        writer.writerows(rows)
+    for row in rows:
+        if row["archived"]:
+            row["section"], row["subsection"] = ARCHIVED, ""
+    rows.sort(key=lambda r: r["archived"])
     readme = ROOT / "README.md"
     head, rest = readme.read_text(encoding="utf-8").split(START)
     tail = rest.split(END)[1]
